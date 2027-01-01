@@ -2,9 +2,9 @@
 # Keep color0–color15 for tools that still read ANSI slots.
 mode = "dark"
 
-# UI Colors (extended)
+# UI accent
+# Cursor follows bright_foreground.
 accent = "#516dff"
-cursor = "#FEFEFE"
 
 # Primary colors
 foreground = "#FEFEFE"

@@ -1,7 +1,10 @@
 # Cyberpunk Edgerunners Omarchy theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/edgerunners)
+
 > [!NOTE]
 > This is an independent, unofficial fan-made project. It is not affiliated with or endorsed by CD PROJEKT RED, Studio TRIGGER or Netflix.
+> The [MIT license](LICENSE) covers only the original palette configuration and README text, not the [artwork or clips](#wallpaper-and-intro-credits).
 
 ![Edgerunners on Omarchy with Fastfetch, btop and Neovim against the Night City wallpaper](preview.png)
 
@@ -35,38 +38,28 @@ wallpapers, with "I just don't want you to die" as the main image.
 | cyan | `#00fff8` | `#00ffff` |
 | muted | `#65656b` | |
 
-## Wallpapers
+## Wallpaper and intro credits
 
-Each wallpaper is named after a quote from *Cyberpunk: Edgerunners*.
+**Source for all nine wallpapers and four silent intros:** [*Cyberpunk: Edgerunners*](https://www.cyberpunk.net/en/edgerunners), a [Netflix anime](https://www.netflix.com/title/81054853) created by CD PROJEKT RED and animated by Studio TRIGGER. The wallpapers are frames from the series, not original artwork by the theme author.
 
-- "All I've ever wanted is for you to live."
-- "Another tale for the next dreamer."
-- "Don't make a name for yourself as a cyberpunk by how you live."
-- "Fast is what you do best, ain't it?"
-- "Fly you to the moon."
-- "I just don't want you to die."
-- "I'll take you to the moon. That's a promise."
-- "Look, Mom, I'm at the top of Arasaka Tower."
-- "You didn't take me to the moon, but you were there with me."
+| Wallpaper | Intro |
+|---|---|
+| [All I've ever wanted is for you to live.](backgrounds/all_ive_ever_wanted_is_for_you_to_live.jpg) | — |
+| [Another tale for the next dreamer.](backgrounds/another_tale_for_the_next_dreamer.jpg) | — |
+| [Don't make a name for yourself as a cyberpunk by how you live.](backgrounds/dont_make_a_name_for_yourself_as_a_cyberpunk_by_how_you_live.jpg) | [MP4](backgrounds/intros/dont_make_a_name_for_yourself_as_a_cyberpunk_by_how_you_live.mp4) |
+| [Fast is what you do best, ain't it?](backgrounds/fast_is_what_you_do_best_aint_it.jpg) | [MP4](backgrounds/intros/fast_is_what_you_do_best_aint_it.mp4) |
+| [Fly you to the moon.](backgrounds/fly_you_to_the_moon.jpg) | — |
+| [I just don't want you to die.](backgrounds/i_just_dont_want_you_to_die.jpg) | [MP4](backgrounds/intros/i_just_dont_want_you_to_die.mp4) |
+| [I'll take you to the moon. That's a promise.](backgrounds/ill_take_you_to_the_moon_thats_a_promise.jpg) | [MP4](backgrounds/intros/ill_take_you_to_the_moon_thats_a_promise.mp4) |
+| [Look, Mom, I'm at the top of Arasaka Tower.](backgrounds/look_mom_im_at_the_top_of_arasaka_tower.jpg) | — |
+| [You didn't take me to the moon, but you were there with me.](backgrounds/you_didnt_take_me_to_the_moon_but_you_were_there_with_me.jpg) | — |
 
-## Intros
+Each intro plays once and fades into its matching wallpaper. Toggle intros with `omarchy theme bg intro toggle`.
 
-Four wallpapers have a short intro clip that plays when you switch to the theme, then eases into the still:
+## License
 
-- "Don't make a name for yourself as a cyberpunk by how you live."
-- "Fast is what you do best, ain't it?"
-- "I just don't want you to die."
-- "I'll take you to the moon. That's a promise."
+You can use, modify and share the original [palette configuration](colors.toml) and original README text under the [MIT license](LICENSE). Keep the copyright and license notice with copies or substantial portions of that work.
 
-Turn intros on or off with `omarchy theme bg intro toggle`.
+The license **does not cover** `backgrounds/`, `preview.png`, quotations from the series, marketplace badges or other third-party material. Those rights belong to their respective owners. This project grants no permission to redistribute that material.
 
-## Credits and license
-
-The [MIT license](LICENSE) applies only to the original palette configuration in
-`colors.toml` and the original text of this README.
-
-The nine wallpapers and four silent intro clips in `backgrounds/` use material
-from [*Cyberpunk: Edgerunners*](https://www.netflix.com/title/81054853), created
-by CD PROJEKT RED and Studio TRIGGER in collaboration with Netflix.
-The MIT license does not cover those files, `preview.png`, quotations from the
-series or other third-party material. Rights remain with their respective owners.
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/edgerunners)
