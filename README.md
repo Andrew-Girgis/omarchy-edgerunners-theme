@@ -4,7 +4,7 @@
 > This is an independent, unofficial fan-made project. It is not affiliated with or endorsed by CD PROJEKT RED, Studio TRIGGER or Netflix.
 > The [MIT license](LICENSE) covers only the original palette configuration and README text, not the [artwork or clips](#wallpaper-and-intro-credits).
 
-![Edgerunners on Omarchy with Fastfetch, btop and Neovim against the Night City wallpaper](preview.png)
+![David and Lucy looking at Earth from the Moon, with Fastfetch and Neovim showing the Edgerunners palette on the right](preview.png)
 
 *Captured in an isolated Sway session on Omarchy. The colour swatches are a Neovim preview aid, not part of the theme.*
 
