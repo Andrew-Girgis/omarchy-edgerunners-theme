@@ -1,7 +1,5 @@
 # Cyberpunk Edgerunners Omarchy theme
 
-[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/edgerunners)
-
 > [!NOTE]
 > This is an independent, unofficial fan-made project. It is not affiliated with or endorsed by CD PROJEKT RED, Studio TRIGGER or Netflix.
 > The [MIT license](LICENSE) covers only the original palette configuration and README text, not the [artwork or clips](#wallpaper-and-intro-credits).
@@ -61,5 +59,3 @@ Each intro plays once and fades into its matching wallpaper. Toggle intros with 
 You can use, modify and share the original [palette configuration](colors.toml) and original README text under the [MIT license](LICENSE). Keep the copyright and license notice with copies or substantial portions of that work.
 
 The license **does not cover** `backgrounds/`, `preview.png`, quotations from the series, marketplace badges or other third-party material. Those rights belong to their respective owners. This project grants no permission to redistribute that material.
-
-[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/edgerunners)
