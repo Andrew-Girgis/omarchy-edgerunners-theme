@@ -1,12 +1,14 @@
 # Cyberpunk Edgerunners Omarchy theme
 
+> [!NOTE]
+> This is an independent, unofficial fan-made project. It is not affiliated with or endorsed by CD PROJEKT RED, Studio TRIGGER or Netflix.
+
 ![Edgerunners on Omarchy with Fastfetch, btop and Neovim against the Night City wallpaper](preview.png)
 
 *Captured in an isolated Sway session on Omarchy. The colour swatches are a Neovim preview aid, not part of the theme.*
 
-An unofficial [Omarchy](https://omarchy.org) fan theme inspired by *Cyberpunk: Edgerunners*.
+An [Omarchy](https://omarchy.org) theme inspired by *Cyberpunk: Edgerunners*.
 Electric cyan, neon green and Edgerunners yellow on a violet-black background.
-This project is not affiliated with or endorsed by CD PROJEKT RED, Studio TRIGGER or Netflix.
 
 ## Install
 
